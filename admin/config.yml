@@ -16,8 +16,8 @@ backend:
 media_folder: "images"
 public_folder: "/images"
 
-site_url: https://lahousse.netlify.app
-display_url: https://lahousse.netlify.app
+site_url: https://lahousselahousse.com
+display_url: https://lahousselahousse.com
 logo_url: /favicon.svg
 
 collections:
