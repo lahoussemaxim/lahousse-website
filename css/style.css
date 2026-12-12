@@ -215,6 +215,9 @@ figcaption span { display: block; }
 
 /* ---------- responsive ---------- */
 @media (max-width: 700px) {
+  /* On phones the size is based on the screen WIDTH, which never changes while scrolling
+     (in-app browsers like Instagram resize the height while you scroll). 2vw ~ 1% of a phone height. */
+  :root { --vh: 2vw; }
   .canvas-list { padding-left: var(--pad); padding-right: var(--pad); gap: 96px; }
   .work__media { margin-right: auto; } /* centered on small screens */
   .work figcaption { margin-top: 12px; }
