@@ -119,7 +119,6 @@ def layout(file, title, description, body)
         <nav class="site-nav" aria-label="Main">
           #{nav}
         </nav>
-        <a class="site-ig" href="#{INSTAGRAM_URL}" target="_blank" rel="noopener">#{INSTAGRAM_ICON}<span>@#{h(HOME['instagram'].to_s.delete('@'))}</span></a>
       </header>
       <main>
     #{body}

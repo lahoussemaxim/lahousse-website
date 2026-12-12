@@ -41,17 +41,16 @@ img { display: block; max-width: 100%; height: auto; }
 /* ---------- header ---------- */
 .site-header {
   display: flex;
-  justify-content: space-between;
+  justify-content: flex-end;
   align-items: baseline;
   gap: 16px 32px;
   flex-wrap: wrap;
   padding: 28px var(--pad);
 }
 
-.site-nav { display: flex; gap: 8px 32px; flex-wrap: wrap; }
+.site-nav { display: flex; gap: 8px 32px; flex-wrap: wrap; justify-content: flex-end; }
 .site-nav a[aria-current="page"] { color: var(--grey); }
 
-.site-ig { display: inline-flex; align-items: center; gap: 8px; }
 
 .ig-icon {
   width: 15px; height: 15px; flex: none;
