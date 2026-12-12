@@ -99,7 +99,7 @@ def layout(file, title, description, body)
     current = href == file ? ' aria-current="page"' : ""
     %(<a href="#{href}"#{current}>#{label}</a>)
   end.join("\n        ")
-  page_title = file == "index.html" ? "Maxim Lahousse — art & design" : "#{title} — Maxim Lahousse"
+  page_title = file == "index.html" ? "Maxim Lahousse — output" : "#{title} — Maxim Lahousse"
   <<~HTML
     <!DOCTYPE html>
     <html lang="en">
