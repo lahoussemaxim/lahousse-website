@@ -1,12 +1,17 @@
 /* Lahousse — minimal portfolio */
 
 :root {
+  --vh: 1vh;           /* screen height unit, replaced by the stable svh where supported */
   --bg: #f8f3ea;       /* off-white cream */
   --ink: #111111;      /* black text */
   --grey: #9a9a9a;     /* active / hover */
   --line: #e4ddd0;
   --pad: clamp(20px, 4vw, 48px);
   --font: "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+
+@supports (height: 1svh) {
+  :root { --vh: 1svh; } /* does not change when the mobile address bar slides in/out */
 }
 
 *, *::before, *::after { box-sizing: border-box; }
@@ -157,11 +162,11 @@ figcaption span { display: block; }
 .canvas-list {
   display: flex;
   flex-direction: column;
-  gap: clamp(180px, 30vh, 340px);
+  gap: clamp(180px, calc(30 * var(--vh)), 340px);
   padding:
     clamp(24px, 4vw, 56px)
     clamp(var(--pad), 12vw, 240px)     /* right margin, like the reference */
-    clamp(160px, 24vh, 280px)
+    clamp(160px, calc(24 * var(--vh)), 280px)
     calc(var(--pad) + 8vw);            /* = the caption line */
 }
 
@@ -169,7 +174,7 @@ figcaption span { display: block; }
 
 .work__media {
   margin-left: auto;
-  width: min(calc(var(--h) * 1vh * var(--a) + var(--gap)), 100%);
+  width: min(calc(var(--h) * var(--vh) * var(--a) + var(--gap)), 100%);
 }
 .work__media > img { width: 100%; }
 
@@ -191,7 +196,7 @@ figcaption span { display: block; }
 }
 
 .design-work .pair { gap: clamp(12px, 2vw, 28px); }
-.design-work .single img { margin: 0 auto; max-height: 80vh; width: auto; }
+.design-work .single img { margin: 0 auto; max-height: calc(80 * var(--vh)); width: auto; }
 
 /* caption left-aligned under the left photo */
 .design-work figcaption { text-align: left; }
@@ -203,13 +208,15 @@ figcaption span { display: block; }
   display: flex;
   justify-content: space-between;
   gap: 16px;
-  padding: 28px var(--pad);
+  /* extra space at the bottom: Netlify shows a small badge in the bottom-right corner */
+  padding: 28px var(--pad) 96px;
   font-size: 13px;
 }
 
 /* ---------- responsive ---------- */
 @media (max-width: 700px) {
   .canvas-list { padding-left: var(--pad); padding-right: var(--pad); gap: 96px; }
+  .work__media { margin-right: auto; } /* centered on small screens */
   .work figcaption { margin-top: 12px; }
 }
 
