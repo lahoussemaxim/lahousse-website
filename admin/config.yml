@@ -1,0 +1,87 @@
+# Decap CMS — admin panel for the Lahousse website
+# Open it at https://<your-site>/admin
+#
+# GitHub account: lahoussemaxim
+
+backend:
+  name: github
+  repo: lahoussemaxim/lahousse-website
+  branch: main
+  commit_messages:
+    update: "Update {{collection}} “{{slug}}”"
+    uploadMedia: "Upload “{{path}}”"
+    deleteMedia: "Delete “{{path}}”"
+
+# All photos are stored in /images
+media_folder: "images"
+public_folder: "/images"
+
+site_url: https://lahousse.netlify.app
+display_url: https://lahousse.netlify.app
+logo_url: /favicon.svg
+
+collections:
+  - name: pages
+    label: "Website"
+    editor:
+      preview: false
+    files:
+      # ---------------------------------------------------------------
+      - name: canvas
+        label: "output on canvas (art)"
+        file: "content/canvas.json"
+        fields:
+          - label: "Works"
+            name: works
+            widget: list
+            add_to_top: true
+            collapsed: true
+            summary: "{{fields.title}} — {{fields.dimensions}}"
+            hint: "New works appear at the top. Drag works to change the order on the website."
+            fields:
+              - { label: "Title", name: title, widget: string }
+              - { label: "Dimensions", name: dimensions, widget: string, required: false, hint: "For example: 40 x 50 (cm is added automatically)" }
+              - { label: "Sold", name: sold, widget: boolean, default: false, required: false, hint: "Switch on to show '– sold' next to the title." }
+              - { label: "Photo", name: image, widget: image, choose_url: false }
+              - { label: "Second photo (only for a diptych, shown on the right)", name: image_right, widget: image, required: false, choose_url: false }
+
+      # ---------------------------------------------------------------
+      - name: design
+        label: "design output"
+        file: "content/design.json"
+        fields:
+          - label: "Works"
+            name: works
+            widget: list
+            add_to_top: true
+            collapsed: true
+            summary: "{{fields.title}} — {{fields.dimensions}}"
+            hint: "New works appear at the top. Drag works to change the order on the website."
+            fields:
+              - { label: "Title", name: title, widget: string }
+              - { label: "Materials", name: materials, widget: string, required: false, hint: "For example: walnut veneer and brushed alu" }
+              - { label: "Dimensions", name: dimensions, widget: string, required: false, hint: "For example: 27 x 32 x 45 (cm is added automatically)" }
+              - { label: "Photo (left)", name: image, widget: image, choose_url: false }
+              - { label: "Detail photo (right)", name: detail, widget: image, required: false, choose_url: false }
+
+      # ---------------------------------------------------------------
+      - name: home
+        label: "home (biography & exhibitions)"
+        file: "content/home.json"
+        fields:
+          - { label: "Name", name: name, widget: string }
+          - { label: "Tagline (big, under the name)", name: tagline, widget: string }
+          - { label: "Subtitle (small, under the tagline)", name: subtitle, widget: string, required: false }
+          - { label: "Photo of the artist", name: photo, widget: image, choose_url: false }
+          - { label: "Instagram username (without @)", name: instagram, widget: string }
+          - { label: "Biography", name: bio, widget: text, hint: "Leave an empty line between paragraphs." }
+          - label: "Exhibitions"
+            name: exhibitions
+            widget: list
+            add_to_top: true
+            summary: "{{fields.year}} — {{fields.title}}"
+            hint: "New exhibitions appear at the top."
+            fields:
+              - { label: "Year", name: year, widget: string }
+              - { label: "Exhibition", name: title, widget: string }
+              - { label: "City", name: city, widget: string, required: false }

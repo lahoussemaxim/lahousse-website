@@ -1,0 +1,55 @@
+{
+  "name": "Lahousse",
+  "tagline": "“Get out of my room!!”",
+  "subtitle": "– designer and maker of these things",
+  "photo": "/images/profile.webp",
+  "instagram": "lahousselahousse",
+  "bio": "Maxim Lahousse (1996) is a Belgian painter and designer whose practice moves fluidly between contemporary art and design. Driven by curiosity and a constant desire to refine his work, he approaches each painting as an opportunity to explore new ideas and forms of expression.\n\nHis visual language is shaped by a wide range of influences, including sports, fashion, architecture and travel. Travel, in particular, is a very important source of inspiration, with objects, scenes and situations encountered along the way often finding their way into his paintings.\n\nLahousse’s surrealist painting style combines playful elements with an intuitive approach. He often depicts everyday, mundane situations, transforming familiar scenes and objects into compositions that feel both personal and light-hearted.",
+  "exhibitions": [
+    {
+      "year": "2026",
+      "title": "Demain art: Group show - Demain to go",
+      "city": "Antwerp"
+    },
+    {
+      "year": "2026",
+      "title": "Dutch design week x The DIRT: The Ashtray, the Cupboard and the Leather Boots - Group show",
+      "city": "Eindhoven"
+    },
+    {
+      "year": "2026",
+      "title": "Brussels design week x UNVEILED collective: REAPPROPRIATE - Group show",
+      "city": "Brussels"
+    },
+    {
+      "year": "2026",
+      "title": "Demain art x Wintercircus - Group show In Between",
+      "city": "Ghent"
+    },
+    {
+      "year": "2026",
+      "title": "Supperclub____ x Restaurant aster: set design",
+      "city": "Ostend"
+    },
+    {
+      "year": "2026",
+      "title": "Demain art: Group show - Demain to go",
+      "city": "Brussels"
+    },
+    {
+      "year": "2026",
+      "title": "LOUD space: Group show LOUD",
+      "city": "Ghent"
+    },
+    {
+      "year": "2025",
+      "title": "Affordable art fair - Lauren Van Middelem Gallery",
+      "city": "Brussels"
+    },
+    {
+      "year": "2025",
+      "title": "Lauren Van Middelem Gallery: Group show",
+      "city": "Knokke"
+    }
+  ]
+}
