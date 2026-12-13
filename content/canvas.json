@@ -3,152 +3,141 @@
     {
       "title": "zoek de fout aan tafel",
       "dimensions": "200 x 140",
-      "image": "/images/canvas-zoek-de-fout-aan-tafel-200-x-140.webp",
-      "sold": true
+      "status": "sold",
+      "image": "/images/canvas-zoek-de-fout-aan-tafel-200-x-140.webp"
     },
     {
       "title": "chaos aan tafel",
       "dimensions": "200 x 140",
-      "image": "/images/canvas-chaos-aan-tafel-200-x-140.webp",
-      "sold": true
+      "status": "sold",
+      "image": "/images/canvas-chaos-aan-tafel-200-x-140.webp"
     },
     {
       "title": "tea time!",
       "dimensions": "120 x 100",
-      "image": "/images/canvas-theekransje-120-x-100.webp",
-      "sold": false
+      "image": "/images/canvas-theekransje-120-x-100.webp"
     },
     {
       "title": "bankruptcy!",
       "dimensions": "24 x 30",
-      "image": "/images/canvas-bankruptcy-24-x-30.webp",
-      "sold": false
+      "image": "/images/canvas-bankruptcy-24-x-30.webp"
     },
     {
       "title": "poets je tanden",
       "dimensions": "24 x 30",
-      "image": "/images/canvas-poets-je-tanden-24-x-30.webp",
-      "sold": true
+      "status": "sold",
+      "image": "/images/canvas-poets-je-tanden-24-x-30.webp"
     },
     {
       "title": "ochtend",
       "dimensions": "40 x 50",
-      "image": "/images/canvas-ochtend-40-x-50.webp",
-      "sold": true
+      "status": "sold",
+      "image": "/images/canvas-ochtend-40-x-50.webp"
     },
     {
       "title": "afternoon tea",
       "dimensions": "40 x 50",
-      "image": "/images/canvas-afternoon-tea-40-x-50.webp",
-      "sold": false
+      "image": "/images/canvas-afternoon-tea-40-x-50.webp"
     },
     {
       "title": "birthday party!",
       "dimensions": "60 x 80",
-      "image": "/images/canvas-birthday-party-60-x-80.webp",
-      "sold": false
+      "image": "/images/canvas-birthday-party-60-x-80.webp"
     },
     {
       "title": "onder de douche",
       "dimensions": "60 x 80",
-      "image": "/images/canvas-onder-de-douche-60-x-80.webp",
-      "sold": true
+      "status": "sold",
+      "image": "/images/canvas-onder-de-douche-60-x-80.webp"
     },
     {
       "title": "hot please",
       "dimensions": "24 x 30",
-      "image": "/images/canvas-hot-please-24-x-30.webp",
-      "sold": true
+      "status": "sold",
+      "image": "/images/canvas-hot-please-24-x-30.webp"
     },
     {
       "title": "CPH breakfast",
       "dimensions": "24 x 30",
-      "image": "/images/canvas-cph-breakfast-24-x-30.webp",
-      "sold": true
+      "status": "sold",
+      "image": "/images/canvas-cph-breakfast-24-x-30.webp"
     },
     {
       "title": "vis op het droge",
       "dimensions": "30 x 40",
-      "image": "/images/canvas-vis-op-het-droge-30-x-40.webp",
-      "sold": false
+      "image": "/images/canvas-vis-op-het-droge-30-x-40.webp"
     },
     {
       "title": "catch of the day",
       "dimensions": "30 x 40",
-      "image": "/images/canvas-catch-of-the-day-30-x-40.webp",
-      "sold": false
+      "image": "/images/canvas-catch-of-the-day-30-x-40.webp"
     },
     {
       "title": "eau de parfum",
       "dimensions": "30 x 40",
-      "image": "/images/canvas-eau-de-parfum-30-x-40.webp",
-      "sold": true
+      "status": "sold",
+      "image": "/images/canvas-eau-de-parfum-30-x-40.webp"
     },
     {
       "title": "brush brush brush",
       "dimensions": "30 x 40",
-      "image": "/images/canvas-brush-brush-brush-30-x-40.webp",
-      "sold": false
+      "image": "/images/canvas-brush-brush-brush-30-x-40.webp"
     },
     {
       "title": "bad day!",
       "dimensions": "30 x 40",
-      "image": "/images/canvas-bad-day-30-x-40.webp",
-      "sold": false
+      "image": "/images/canvas-bad-day-30-x-40.webp"
     },
     {
       "title": "boter aan tafel",
       "dimensions": "24 x 30",
-      "image": "/images/canvas-boter-aan-tafel-24-x-30.webp",
-      "sold": true
+      "status": "sold",
+      "image": "/images/canvas-boter-aan-tafel-24-x-30.webp"
     },
     {
       "title": "mes en vork",
       "dimensions": "40 x 50",
-      "image": "/images/canvas-mes-en-vork-40-x-50.webp",
-      "sold": false
+      "image": "/images/canvas-mes-en-vork-40-x-50.webp"
     },
     {
       "title": "mes en vork en lepel",
       "dimensions": "30 x 40",
-      "image": "/images/canvas-mes-en-vork-en-lepel-30-x-40.webp",
-      "sold": false
+      "image": "/images/canvas-mes-en-vork-en-lepel-30-x-40.webp"
     },
     {
       "title": "mes en vork en lemons",
       "dimensions": "30 x 40",
-      "image": "/images/canvas-mes-en-vork-en-lemons-30-x-40.webp",
-      "sold": true
+      "status": "sold",
+      "image": "/images/canvas-mes-en-vork-en-lemons-30-x-40.webp"
     },
     {
       "title": "handcreme en vork",
       "dimensions": "24 x 30",
-      "image": "/images/canvas-handcreme-en-vork-24-x-30.webp",
-      "sold": true
+      "status": "sold",
+      "image": "/images/canvas-handcreme-en-vork-24-x-30.webp"
     },
     {
       "title": "melk is goed voor elk",
       "dimensions": "24 x 30",
-      "image": "/images/canvas-melk-is-goed-voor-elk-24-x-30.webp",
-      "sold": false
+      "image": "/images/canvas-melk-is-goed-voor-elk-24-x-30.webp"
     },
     {
       "title": "boterham aan tafel",
       "dimensions": "40 x 50",
-      "image": "/images/canvas-boterham-aan-tafel-40-x-50.webp",
-      "sold": true
+      "status": "sold",
+      "image": "/images/canvas-boterham-aan-tafel-40-x-50.webp"
     },
     {
       "title": "communication is key (1)",
       "dimensions": "40 x 50",
-      "image": "/images/canvas-communication-is-key-40-x-50.webp",
-      "sold": true
+      "status": "sold",
+      "image": "/images/canvas-communication-is-key-40-x-50.webp"
     },
     {
       "title": "communication is key (2)",
       "dimensions": "40 x 50",
-      "image": "/images/canvas-communication-is-key-2-40-x-50.webp",
-      "sold": true
+      "status": "sold",
+      "image": "/images/canvas-communication-is-key-2-40-x-50.webp"
     }
   ]
 }
