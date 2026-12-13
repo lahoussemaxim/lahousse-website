@@ -15,12 +15,14 @@
     {
       "title": "tea time!",
       "dimensions": "120 x 100",
-      "image": "/images/canvas-theekransje-120-x-100.webp"
+      "image": "/images/canvas-theekransje-120-x-100.webp",
+      "status": "more info soon"
     },
     {
       "title": "bankruptcy!",
       "dimensions": "24 x 30",
-      "image": "/images/canvas-bankruptcy-24-x-30.webp"
+      "image": "/images/canvas-bankruptcy-24-x-30.webp",
+      "status": "available"
     },
     {
       "title": "poets je tanden",
@@ -37,12 +39,14 @@
     {
       "title": "afternoon tea",
       "dimensions": "40 x 50",
-      "image": "/images/canvas-afternoon-tea-40-x-50.webp"
+      "image": "/images/canvas-afternoon-tea-40-x-50.webp",
+      "status": "more info soon"
     },
     {
       "title": "birthday party!",
       "dimensions": "60 x 80",
-      "image": "/images/canvas-birthday-party-60-x-80.webp"
+      "image": "/images/canvas-birthday-party-60-x-80.webp",
+      "status": "more info soon"
     },
     {
       "title": "onder de douche",
@@ -65,12 +69,14 @@
     {
       "title": "vis op het droge",
       "dimensions": "30 x 40",
-      "image": "/images/canvas-vis-op-het-droge-30-x-40.webp"
+      "image": "/images/canvas-vis-op-het-droge-30-x-40.webp",
+      "status": "available"
     },
     {
       "title": "catch of the day",
       "dimensions": "30 x 40",
-      "image": "/images/canvas-catch-of-the-day-30-x-40.webp"
+      "image": "/images/canvas-catch-of-the-day-30-x-40.webp",
+      "status": "available"
     },
     {
       "title": "eau de parfum",
@@ -81,12 +87,14 @@
     {
       "title": "brush brush brush",
       "dimensions": "30 x 40",
-      "image": "/images/canvas-brush-brush-brush-30-x-40.webp"
+      "image": "/images/canvas-brush-brush-brush-30-x-40.webp",
+      "status": "available"
     },
     {
       "title": "bad day!",
       "dimensions": "30 x 40",
-      "image": "/images/canvas-bad-day-30-x-40.webp"
+      "image": "/images/canvas-bad-day-30-x-40.webp",
+      "status": "more info soon"
     },
     {
       "title": "boter aan tafel",
@@ -97,12 +105,14 @@
     {
       "title": "mes en vork",
       "dimensions": "40 x 50",
-      "image": "/images/canvas-mes-en-vork-40-x-50.webp"
+      "image": "/images/canvas-mes-en-vork-40-x-50.webp",
+      "status": "available"
     },
     {
       "title": "mes en vork en lepel",
       "dimensions": "30 x 40",
-      "image": "/images/canvas-mes-en-vork-en-lepel-30-x-40.webp"
+      "image": "/images/canvas-mes-en-vork-en-lepel-30-x-40.webp",
+      "status": "available"
     },
     {
       "title": "mes en vork en lemons",
@@ -119,7 +129,8 @@
     {
       "title": "melk is goed voor elk",
       "dimensions": "24 x 30",
-      "image": "/images/canvas-melk-is-goed-voor-elk-24-x-30.webp"
+      "image": "/images/canvas-melk-is-goed-voor-elk-24-x-30.webp",
+      "status": "available"
     },
     {
       "title": "boterham aan tafel",
