@@ -16,7 +16,11 @@
 
 *, *::before, *::after { box-sizing: border-box; }
 
-html { -webkit-text-size-adjust: 100%; }
+html {
+  -webkit-text-size-adjust: 100%;
+  background: var(--bg);   /* also on html, so every browser paints the whole screen cream */
+  color-scheme: light;     /* the site has one (light) look; no automatic dark/white adjustments */
+}
 
 body {
   margin: 0;

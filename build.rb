@@ -115,6 +115,8 @@ def layout(file, title, description, body)
     <head>
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f3ea">
+  <meta name="color-scheme" content="light">
       <title>#{h(page_title)}</title>
       <meta name="description" content="#{h(description)}">
       <meta property="og:title" content="#{h(page_title)}">
