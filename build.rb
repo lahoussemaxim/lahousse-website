@@ -100,6 +100,15 @@ def layout(file, title, description, body)
     %(<a href="#{href}"#{current}>#{label}</a>)
   end.join("\n        ")
   page_title = file == "index.html" ? "Maxim Lahousse — output" : "#{title} — Maxim Lahousse"
+  # Title block (name + tagline + subtitle) on every page. On the home page the name is
+  # the page's main heading; on the other pages it links back to home.
+  name = if file == "index.html"
+           %(<h1 class="hero__name">#{h(HOME['name'])}</h1>)
+         else
+           %(<p class="hero__name"><a href="index.html">#{h(HOME['name'])}</a></p>)
+         end
+  subtitle = HOME["subtitle"].to_s.strip.empty? ? "" : %(\n  <p class="hero__subtitle">#{h(HOME['subtitle'])}</p>)
+  hero = %(<section class="hero">\n  #{name}\n  <p class="hero__tagline">#{h(HOME['tagline'])}</p>#{subtitle}\n</section>)
   <<~HTML
     <!DOCTYPE html>
     <html lang="en">
@@ -121,6 +130,7 @@ def layout(file, title, description, body)
         </nav>
       </header>
       <main>
+    #{hero}
     #{body}
       </main>
       <footer class="site-footer">
@@ -141,12 +151,6 @@ def build_home
   end.join("\n")
 
   body = <<~HTML
-    <section class="hero">
-      <h1 class="hero__name">#{h(HOME['name'])}</h1>
-      <p class="hero__tagline">#{h(HOME['tagline'])}</p>
-      <p class="hero__subtitle">#{h(HOME['subtitle'])}</p>
-    </section>
-
     <section class="about">
       <div class="about__photo">
         #{img(HOME['photo'], 'Maxim Lahousse', eager: true)}
@@ -190,7 +194,11 @@ def build_canvas
   works = load("canvas.json")["works"] || []
   items = works.each_with_index.map do |w, i|
     eager = i < 2
-    title = w["sold"] ? "#{w['title']} – sold" : w["title"]
+    # status: "sold", "available", "more info soon" or empty (no label).
+    # Older entries may still have sold: true from before the status field existed.
+    status = w["status"].to_s.strip
+    status = "sold" if status.empty? && w["sold"] == true
+    title = status.empty? ? w["title"] : "#{w['title']} – #{status}"
     caption = [title, with_cm(w["dimensions"])].reject { |s| s.to_s.strip.empty? }
     figcaption = caption.map { |c| "<span>#{h(c)}</span>" }.join
     a1 = ratio(w["image"])

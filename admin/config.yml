@@ -41,7 +41,12 @@ collections:
             fields:
               - { label: "Title", name: title, widget: string }
               - { label: "Dimensions", name: dimensions, widget: string, required: false, hint: "For example: 40 x 50 (cm is added automatically)" }
-              - { label: "Sold", name: sold, widget: boolean, default: false, required: false, hint: "Switch on to show '– sold' next to the title." }
+              - label: "Status"
+                name: status
+                widget: select
+                required: false
+                options: ["sold", "available", "more info soon"]
+                hint: "Shown next to the title, e.g. '– available'. Leave empty for no label."
               - { label: "Photo", name: image, widget: image, choose_url: false }
               - { label: "Second photo (only for a diptych, shown on the right)", name: image_right, widget: image, required: false, choose_url: false }
 
