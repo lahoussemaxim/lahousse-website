@@ -13,9 +13,21 @@
       "image": "/images/canvas-chaos-aan-tafel-200-x-140.webp"
     },
     {
+      "image": "/images/dsc_0018.jpg",
+      "title": "Damme aan tafel",
+      "dimensions": "200 x 140",
+      "status": "sold"
+    },
+    {
       "title": "tea time!",
       "dimensions": "120 x 100",
       "image": "/images/canvas-theekransje-120-x-100.webp",
+      "status": "more info soon"
+    },
+    {
+      "image": "/images/dsc_0016.jpg",
+      "title": "tafel aan het raam",
+      "dimensions": "24 x 30",
       "status": "more info soon"
     },
     {
@@ -46,6 +58,12 @@
       "title": "birthday party!",
       "dimensions": "60 x 80",
       "image": "/images/canvas-birthday-party-60-x-80.webp",
+      "status": "more info soon"
+    },
+    {
+      "image": "/images/dsc_0021.jpg",
+      "title": "vieruurtje",
+      "dimensions": "60 x 80",
       "status": "more info soon"
     },
     {
